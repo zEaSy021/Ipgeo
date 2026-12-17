@@ -1,3 +1,5 @@
+![Ipgeo · Mapa mundial ASCII con siete conexiones animadas entre seis direcciones IP de ejemplo](./ipgeo.svg)
+
 # Ipgeo · Análisis de capturas de red
 
 Ipgeo usa PowerShell y TShark para resumir las conexiones de un dispositivo a partir de una captura de Wireshark. Permite comparar las consultas DNS, las direcciones IP de destino y los nombres de servidor visibles en TLS.
