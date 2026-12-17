@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="526" viewBox="0 0 1080 526" role="img" aria-labelledby="name">
+<title id="name">IPGEO · Mapa ASCII de conexiones simuladas con direcciones de ejemplo</title>
+<defs>
+<linearGradient id="ocean" x2="1" y2=".6"><stop stop-color="#071328"/><stop offset="1" stop-color="#0a2836"/></linearGradient>
+<pattern id="mesh" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="7" cy="8" r="1" fill="#75cdf7" opacity=".23"/></pattern>
+</defs>
+<style>
+text{font-family:'Courier New',monospace;white-space:pre}
+.packet{stroke-dasharray:1.5 98.5;stroke-linecap:round;animation:travel 4s linear infinite}
+.ring{transform-box:fill-box;transform-origin:center;animation:ping 2.6s ease-out infinite}
+@keyframes travel{to{stroke-dashoffset:-100}}
+@keyframes ping{0%{transform:scale(.6);opacity:1}100%{transform:scale(2.4);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1080" height="526" rx="20" fill="url(#ocean)"/>
+<rect y="69" width="1080" height="404" fill="url(#mesh)"/>
+<path d="M30 68H1050 M30 474H1050" stroke="#235164"/>
+<text x="33" y="46" fill="#61f5d6" font-size="34" font-weight="bold">&gt; IPGEO_</text>
+<text x="239" y="43" font-size="19" fill="#d5ecfa">ANÁLISIS DE RED</text>
+<text x="1045" y="43" text-anchor="end" font-size="17" fill="#ffc889">[ SIMULACIÓN ]</text>
+<g fill="#48859b" font-size="11.67" font-weight="bold" xml:space="preserve">
+<text x="36" y="89">                                                 +##%#@##%#@##%+</text>
+<text x="36" y="98.5">                             ++++++++++++++++++++#%@###%@###%@##+</text>
+<text x="36" y="108">                        +++++++++++++++#@+     +++@%###@%###@%##++                                           ++++</text>
+<text x="36" y="117.5">                                       +#+        +#@#%##@#%##++                                   ++++++++++%##@++++++++++++</text>
+<text x="36" y="127">        +++++++++++++++++   +++++++++   +++++      +#######+++                 +++++++    ++++  +++##########################++++++++++++</text>
+<text x="36" y="136.5">     +++#@##%#@##%#@##%#@+++#@##%#+        ++++    ++#@##++    +++           ++@+ ++@#++++##%#++#%#@##%#@##%#@##%#@##%#@##%#@##%#@##%#@##+++++++</text>
+<text x="36" y="146">      ++##+++++++###%@###%@###%@#+      ++           ++++                  ++##+    +%@###%@###%@###%@###%@###%@###%@###%@###%@###+++++%@++++</text>
+<text x="36" y="155.5">        ++       ++#@%###@%###@%#+       +++++                        +   +  ++  +++#@%###@%###@%###@%###@%###@%###@%###@%###@%##+     ++</text>
+<text x="36" y="165">      +            +##@#%##@#%##@#++    +#@#%#++                      ++    +@#++#@#%##@#%##@#%##@#%##@#%##@#%##@#%##@#%##@#%##@+      +</text>
+<text x="36" y="174.5">                    ++##############++++#######+++                  + +#+ ++###################################################+</text>
+<text x="36" y="184">                      +#@##%#@##%#@##%#@##%#@++                        +%+@##%#@##%#+++%#@##%#@##%#@##%#@##%#@##%#@##%#@##%#@#+</text>
+<text x="36" y="193.5">                      +##%@###%@###%@###%@#++                          +#++++#+#%@#+   +##%@###%@###%@###%@###%@###%@###%@##++</text>
+<text x="36" y="203">                      +##@%###@%###@%###@%+                         +++%+    + +@++    +##@%###@%###@%###@%###@%###@%###+%#+    +</text>
+<text x="36" y="212.5">                       +%##@#%##@#%##@#%#+                          ++#+        +  ++++@#%##@#%##@#%##@#%##@#%##@#%##@#+ ++    ++</text>
+<text x="36" y="222">                        +################+                            +#+++++      ++###################################+     ++</text>
+<text x="36" y="231.5">                         ++%#@##%#@++++@+                            +##%#@##++++    +#%#@##%#@##%#@##%#@##%#@##%#@##%#@+   +</text>
+<text x="36" y="241">                           +##%@#++    +                            +#%@###%@###%++++ +###%@##++++##%@###%@###%@###%@##+</text>
+<text x="36" y="250.5">                            +#@%+                                 ++##@%###@%###@%###+ +##@%#+    ++@%###@%+##@%###@+++</text>
+<text x="36" y="260">                             ++++    + ++                        +#@#%##@#%##@#%##@#%+ +#%##@+      +#@#%++ ++##@#%+</text>
+<text x="36" y="269.5">                                +++++                            +####################+ +##++        +##+     +###+</text>
+<text x="36" y="279">                                   ++                            +#%#@##%#@##%#@##%#@##+ ++          +%+      +#+#+     ++</text>
+<text x="36" y="288.5">                                     +++++++                      +###%@###%@###%@###%@#+#%+          ++       + ++     ++</text>
+<text x="36" y="298">                                       ++%##++++                   +++++++++%###@%###@%###@+                   +         +</text>
+<text x="36" y="307.5">                                         +@#%##@+++                         +@#%##@#%##@#%+                          ++</text>
+<text x="36" y="317">                                         +#########+                        +############+                     +   ++#+</text>
+<text x="36" y="326.5">                                        +#%#@##%#@##++                      +%#@##%#@##%+                       +   ++++</text>
+<text x="36" y="336">                                        +@###%@###%@##+++                   +###%@###%@#+                        +             +++</text>
+<text x="36" y="345.5">                                        +%###@%###@%###@%+                   +##@%###@%+                          +++            +++</text>
+<text x="36" y="355">                                         +@#%##@#%##@#%#+                    +#%##@#%##+</text>
+<text x="36" y="364.5">                                         +##############+                    +########+    +                              ++++++ +</text>
+<text x="36" y="374">                                          +#@##%#@##%#++                     +#@##%#@+    ++                            ++%#@##%+@+</text>
+<text x="36" y="383.5">                                          +##%@###%@#+                       +##%@###+    +                          +++%@###%@###%+</text>
+<text x="36" y="393">                                           +#@%###@%+                        +##@%###+    +                          +##@%###@%###@%+</text>
+<text x="36" y="402.5">                                           +%##@#%#+                          +%##@#+                                +#%##@#%##@#%##+</text>
+<text x="36" y="412">                                           +######+                            +++++                                  +++++++++####+</text>
+<text x="36" y="421.5">                                           +@##%++                                                                             ++@++</text>
+<text x="36" y="431">                                          +##%++                                                                                 +</text>
+<text x="36" y="440.5">                                          +##+                                                                                              ++</text>
+<text x="36" y="450">                                          +#%+                                                                                             +</text>
+<text x="36" y="459.5">                                          +##+</text>
+<text x="36" y="469">                                          ++++</text>
+<text x="36" y="478.5"></text>
+</g>
+<g fill="none">
+<path d="M332,195 Q423 97 530,195" stroke="#50ead9" stroke-width="2" opacity=".8"/>
+<path d="M332,195 Q423 97 530,195" class="packet" pathLength="100" stroke="#fff3a8" stroke-width="5" style="animation-duration:3s;animation-delay:-0s"/>
+<path d="M530,195 Q740 51 925,210" stroke="#50ead9" stroke-width="2" opacity=".8"/>
+<path d="M530,195 Q740 51 925,210" class="packet" pathLength="100" stroke="#fff3a8" stroke-width="5" style="animation-duration:3.35s;animation-delay:-0.83s"/>
+<path d="M332,195 Q308 313 410,377" stroke="#50ead9" stroke-width="2" opacity=".8"/>
+<path d="M332,195 Q308 313 410,377" class="packet" pathLength="100" stroke="#fff3a8" stroke-width="5" style="animation-duration:3.7s;animation-delay:-1.66s"/>
+<path d="M410,377 Q498 450 592,400" stroke="#50ead9" stroke-width="2" opacity=".8"/>
+<path d="M410,377 Q498 450 592,400" class="packet" pathLength="100" stroke="#fff3a8" stroke-width="5" style="animation-duration:4.05s;animation-delay:-2.4899999999999998s"/>
+<path d="M530,195 Q647 278 592,400" stroke="#50ead9" stroke-width="2" opacity=".8"/>
+<path d="M530,195 Q647 278 592,400" class="packet" pathLength="100" stroke="#fff3a8" stroke-width="5" style="animation-duration:4.4s;animation-delay:-3.32s"/>
+<path d="M925,210 Q1032 295 962,410" stroke="#50ead9" stroke-width="2" opacity=".8"/>
+<path d="M925,210 Q1032 295 962,410" class="packet" pathLength="100" stroke="#fff3a8" stroke-width="5" style="animation-duration:4.75s;animation-delay:-4.1499999999999995s"/>
+<path d="M592,400 Q815 367 925,210" stroke="#50ead9" stroke-width="2" opacity=".8"/>
+<path d="M592,400 Q815 367 925,210" class="packet" pathLength="100" stroke="#fff3a8" stroke-width="5" style="animation-duration:5.1s;animation-delay:-4.9799999999999995s"/>
+</g>
+<g transform="translate(332 195)">
+<circle class="ring" r="8" fill="none" stroke="#ffbe70" stroke-width="1.5" style="animation-delay:-0s"/>
+<circle r="6" fill="#ffd38b" stroke="#082034" stroke-width="2"/>
+<rect x="-142" y="12" width="126" height="28" rx="5" fill="#061624" stroke="#35697a"/>
+<text x="-133" y="32" font-size="18" fill="#f0fbff">192.0.2.14</text></g>
+<g transform="translate(530 195)">
+<circle class="ring" r="8" fill="none" stroke="#ffbe70" stroke-width="1.5" style="animation-delay:-0.45s"/>
+<circle r="6" fill="#ffd38b" stroke="#082034" stroke-width="2"/>
+<rect x="-75" y="-52" width="147.60000000000002" height="28" rx="5" fill="#061624" stroke="#35697a"/>
+<text x="-66" y="-32" font-size="18" fill="#f0fbff">198.51.100.8</text></g>
+<g transform="translate(925 210)">
+<circle class="ring" r="8" fill="none" stroke="#ffbe70" stroke-width="1.5" style="animation-delay:-0.9s"/>
+<circle r="6" fill="#ffd38b" stroke="#082034" stroke-width="2"/>
+<rect x="-26" y="20" width="136.8" height="28" rx="5" fill="#061624" stroke="#35697a"/>
+<text x="-17" y="40" font-size="18" fill="#f0fbff">203.0.113.7</text></g>
+<g transform="translate(410 377)">
+<circle class="ring" r="8" fill="none" stroke="#ffbe70" stroke-width="1.5" style="animation-delay:-1.35s"/>
+<circle r="6" fill="#ffd38b" stroke="#082034" stroke-width="2"/>
+<rect x="-160" y="8" width="147.60000000000002" height="28" rx="5" fill="#061624" stroke="#35697a"/>
+<text x="-151" y="28" font-size="18" fill="#f0fbff">203.0.113.42</text></g>
+<g transform="translate(592 400)">
+<circle class="ring" r="8" fill="none" stroke="#ffbe70" stroke-width="1.5" style="animation-delay:-1.8s"/>
+<circle r="6" fill="#ffd38b" stroke="#082034" stroke-width="2"/>
+<rect x="12" y="0" width="126" height="28" rx="5" fill="#061624" stroke="#35697a"/>
+<text x="21" y="20" font-size="18" fill="#f0fbff">192.0.2.61</text></g>
+<g transform="translate(962 410)">
+<circle class="ring" r="8" fill="none" stroke="#ffbe70" stroke-width="1.5" style="animation-delay:-2.25s"/>
+<circle r="6" fill="#ffd38b" stroke="#082034" stroke-width="2"/>
+<rect x="-162" y="13" width="158.4" height="28" rx="5" fill="#061624" stroke="#35697a"/>
+<text x="-153" y="33" font-size="18" fill="#f0fbff">198.51.100.25</text></g>
+<text x="34" y="507" font-size="17" fill="#8ebccd">PS &gt; <tspan fill="#64eed5">TShark</tspan>  /  DNS  +  SNI  +  IPv4</text>
+<text x="1045" y="507" text-anchor="end" font-size="17" fill="#8ebccd">06 NODOS   /   07 RUTAS</text>
+</svg>
